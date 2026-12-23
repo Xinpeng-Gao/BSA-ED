@@ -1,0 +1,3 @@
+chrom	length	length_source	SNPs	windows	eligible
+chr1	6000000	contig_or_fai	239	101	101
+chr2	6000000	contig_or_fai	239	101	101

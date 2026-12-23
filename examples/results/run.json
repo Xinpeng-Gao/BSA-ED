@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "status": "ok",
+  "parameters": {
+    "power": 4,
+    "vcf": "examples\\example.vcf",
+    "list_samples": false,
+    "b0": "Low",
+    "b1": "High",
+    "out": "examples\\results",
+    "chrom": null,
+    "fai": null,
+    "filtered": false,
+    "min_depth": 10,
+    "min_mac": 3,
+    "min_alt": 0.3,
+    "window": 1000000,
+    "step": 50000,
+    "min_snps": 20,
+    "max_gap": 500000,
+    "no_sites": false
+  },
+  "counts": {
+    "input": 480,
+    "kept": 478,
+    "site_filter": 2
+  },
+  "missing_annotations": {},
+  "thresholds": {
+    "P95": 0.8939871249999994,
+    "P99": 0.9635908812499998,
+    "P99.5": 0.966769246875
+  },
+  "warnings": []
+}
